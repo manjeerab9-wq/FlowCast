@@ -1,0 +1,46 @@
+
+project:
+  name: FlowCast
+  version: "1.0.0"
+  description: AI-Powered Smart Traffic Flow Prediction Platform
+
+paths:
+  raw_data: data/raw
+  interim_data: data/interim
+  processed_data: data/processed
+  models: models
+  reports: reports
+  figures: reports/figures
+
+data_files:
+  traffic: traffic_sensor_log.csv
+  weather: weather_observations.csv
+  calendar: calendar_events.csv
+
+training:
+  test_size: 0.2
+  random_state: 42
+  split_strategy: time_based
+
+targets:
+  regression:
+    - traffic_volume
+    - travel_time
+  classification:
+    - congestion_level
+    - accident_risk
+
+models:
+  regression:
+    - LinearRegression
+    - DecisionTree
+    - RandomForest
+    - GradientBoosting
+    - XGBoost
+  deep_learning:
+    - LSTM
+    - GRU
+
+dashboard:
+  title: FlowCast - Smart Traffic Dashboard
+  port: 8501
