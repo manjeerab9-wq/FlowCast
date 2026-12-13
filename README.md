@@ -14,6 +14,7 @@ The project combines data engineering, exploratory data analysis, feature engine
 - Trained and compared multiple machine learning models.
 - Built an LSTM model for traffic volume prediction.
 - Developed an interactive Streamlit dashboard with nine analytical pages.
+- Created an automated testing suite with **11 passing pytest tests**.
 
 ## Technologies Used
 
@@ -23,6 +24,7 @@ The project combines data engineering, exploratory data analysis, feature engine
 - **Deep Learning:** PyTorch, LSTM
 - **Visualization:** Matplotlib, Seaborn, Plotly
 - **Dashboard:** Streamlit
+- **Testing:** Pytest
 - **Development Tools:** Git, GitHub, YAML
 
 ## Project Structure
@@ -45,6 +47,9 @@ FlowCast/
 │   └── analysis summaries
 ├── dashboard/
 │   └── app.py
+├── tests/
+│   ├── test_dataset.py
+│   └── test_project_structure.py
 ├── config.yaml
 ├── requirements.txt
 ├── requirements-lock.txt
@@ -217,6 +222,67 @@ The dashboard will open in your browser at the local Streamlit address.
 
 **Note:** The processed dataset and dashboard report files must be present in their expected project folders. Raw data and intermediate training files are not included in the repository.
 
+## Automated Testing
+
+FlowCast includes an automated testing suite built using **Pytest** to validate project structure and dataset integrity.
+
+### Test Coverage
+
+The current test suite contains **11 automated tests** across two test files.
+
+**1. Project Structure Tests (`test_project_structure.py`)**
+
+- Verify that the dashboard application exists.
+- Verify that the README and requirements files exist.
+- Verify that the configuration file exists.
+- Verify that the processed dataset exists.
+- Verify that the source and reports folders exist.
+
+**2. Dataset Validation Tests (`test_dataset.py`)**
+
+- Verify that the dataset loads successfully.
+- Check the presence of required dataset columns.
+- Check for duplicate road and timestamp records.
+- Verify that the dataset contains exactly 25 unique roads.
+
+### Run Automated Tests
+
+Install dependencies:
+
+```bash
+pip install -r requirements.txt
+```
+
+Run all automated tests:
+
+```bash
+python -m pytest -v
+```
+
+Run only project structure tests:
+
+```bash
+python -m pytest tests/test_project_structure.py -v
+```
+
+Run only dataset validation tests:
+
+```bash
+python -m pytest tests/test_dataset.py -v
+```
+
+### Latest Test Results
+
+| Test Suite | Passed | Failed |
+|---|---:|---:|
+| Project Structure Tests | 7 | 0 |
+| Dataset Validation Tests | 4 | 0 |
+| **Total** | **11** | **0** |
+
+**Result:** All 11 automated tests passed successfully in the local development environment, with no warnings in the final test run.
+
+These tests validate the current project structure and dataset integrity. They do not constitute complete testing of every model-training pipeline or dashboard interaction.
+
 ## Data Quality Notes
 
 - Original traffic records: 178,468.
@@ -254,6 +320,7 @@ The dashboard will open in your browser at the local Streamlit address.
 - LSTM traffic volume modelling.
 - Model evaluation and comparison.
 - Interactive Streamlit dashboard.
+- Automated testing suite with 11 passing tests.
 
 **Future Work:**
 - Further model improvements.
