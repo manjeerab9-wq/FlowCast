@@ -1,5 +1,7 @@
 # FlowCast: AI-Powered Smart Traffic Flow Prediction Platform
 
+[![FlowCast Tests](https://github.com/manjeerab9-wq/FlowCast/actions/workflows/ci.yml/badge.svg)](https://github.com/manjeerab9-wq/FlowCast/actions/workflows/ci.yml)
+
 ## Project Overview
 
 FlowCast is an end-to-end traffic analytics and machine learning project that analyzes historical traffic patterns and predicts traffic conditions using traffic sensor data, weather observations, and calendar information.
