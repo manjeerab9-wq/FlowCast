@@ -18,6 +18,20 @@ The project combines data engineering, exploratory data analysis, feature engine
 - Developed an interactive Streamlit dashboard with nine analytical pages.
 - Created an automated testing suite with **11 passing pytest tests**.
 
+## Dashboard Screenshots
+
+### 1. Dashboard Overview
+![FlowCast Dashboard Overview](screenshots/dashboard_overview.png)
+
+### 2. Congestion Analysis
+![FlowCast Congestion Analysis](screenshots/congestion_analysis.png)
+
+### 3. Model Performance
+![FlowCast Model Performance](screenshots/model_performance.png)
+
+### 4. Additional Model Results
+![FlowCast Additional Model Results](screenshots/additional_model_results.png)
+
 ## Technologies Used
 
 - **Programming:** Python 3.11
