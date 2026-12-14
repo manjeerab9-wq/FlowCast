@@ -20,3 +20,5 @@ models/*.joblib
 models/*.pkl
 models/*.pth
 models/*.npy
+
+.pytest_cache/
